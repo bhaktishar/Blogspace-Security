@@ -11,18 +11,19 @@
         <div class="login-card">
             <h1>Welcome Back!</h1>
             <p>Login to Explore BlogSpace</p>
-            <form>
+            <form id="loginForm">
                 <div class="input-group">
                     <label for="email">Email</label>
-                    <input type="email" id="email" placeholder="Enter your email">
+                    <input type="email" id="email" placeholder="Enter your email" required>
                 </div>
                 <div class="input-group">
                     <label for="password">Password</label>
-                    <input type="password" id="password" placeholder="Enter your password">
+                    <input type="password" id="password" placeholder="Enter your password" required>
                 </div>
                 <button type="submit">Login</button>
             </form>
 
+            <script src="../js/login.js"></script>
             <p class="signup-text">
                 Don't have an account?
                 <a href="#">Sign Up</a>
